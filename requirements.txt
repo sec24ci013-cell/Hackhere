@@ -1,0 +1,12 @@
+fastapi[standard]
+uvicorn
+motor==3.4.0
+beanie
+minio
+celery
+redis
+passlib[bcrypt]
+python-jose[cryptography]
+pydantic
+pydantic-settings
+python-multipart
